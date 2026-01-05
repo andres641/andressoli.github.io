@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANDRES_SOLI99 - Perfil Gaming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="username">ANDRES_SOLI99</div>
+            <div class="subtitle">⚡ PROFESIONAL GAMING ⚡</div>
+        </div>
+
+        <div class="decorative-line"></div>
+
+        <!-- Experience Section -->
+        <div class="experience-section">
+            <h2 class="section-title">💼 Mi Experiencia</h2>
+            <div class="roles-grid">
+                <div class="role-card">
+                    <div class="role-icon">🛡️</div>
+                    <div class="role-title">HELPER</div>
+                    <div class="role-description">
+                        Experiencia en asistencia a jugadores, resolución de dudas y soporte técnico en servidores de gaming.
+                    </div>
+                </div>
+                <div class="role-card">
+                    <div class="role-icon">⚔️</div>
+                    <div class="role-title">MODERADOR</div>
+                    <div class="role-description">
+                        Gestión de comunidades, moderación de chat, aplicación de reglas y mantenimiento del orden.
+                    </div>
+                </div>
+                <div class="role-card">
+                    <div class="role-icon">📣</div>
+                    <div class="role-title">ADMINISTRADOR</div>
+                    <div class="role-description">
+                        Administración completa de servidores, configuración de plugins, gestión de staff y eventos.
+                    </div>
+                </div>
+                <div class="role-card">
+                    <div class="role-icon">🏢</div>
+                    <div class="role-title">ORGANIZACIÓN</div>
+                    <div class="role-description">
+                        Organización de servidores desde cero, estructuración de rangos, sistemas y economía.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="skills-section">
+            <h2 class="skills-title">🔥 Habilidades & Competencias</h2>
+            <div class="skills-grid">
+                <div class="skill-badge">Gestión de Staff</div>
+                <div class="skill-badge">Moderación Avanzada</div>
+                <div class="skill-badge">Resolución de Conflictos</div>
+                <div class="skill-badge">Configuración de Plugins</div>
+                <div class="skill-badge">Organización de Eventos</div>
+                <div class="skill-badge">Atención al Usuario</div>
+                <div class="skill-badge">Liderazgo</div>
+                <div class="skill-badge">Trabajo en Equipo</div>
+                <div class="skill-badge">Toma de Decisiones</div>
+                <div class="skill-badge">Comunicación Efectiva</div>
+            </div>
+        </div>
+
+        <div class="decorative-line"></div>
+
+        <!-- Stats Section -->
+        <div class="stats-section">
+            <div class="stat-box">
+                <div class="stat-number">100+</div>
+                <div class="stat-label">Horas de Experiencia</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">4</div>
+                <div class="stat-label">Roles Dominados</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">∞</div>
+                <div class="stat-label">Compromiso</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">★</div>
+                <div class="stat-label">Dedicación 24/7</div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p class="footer-text">
+                "La experiencia no se compra, se gana con dedicación y esfuerzo"
+            </p>
+            <p class="footer-text" style="margin-top: 20px; color: #FFD700; font-weight: bold;">
+                📧 Disponible para nuevos proyectos y oportunidades
+            </p>
+            <!-- Sección de contactos -->
+            <div style="margin-top: 40px; padding-top: 30px; border-top: 2px solid #FFD700;">
+                <button onclick="openContactsModal()" class="contact-btn">
+                    📱 Mis Contactos
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para recomendaciones y contactos -->
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <h2 class="modal-title" id="modalTitle"></h2>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
